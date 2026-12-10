@@ -958,3 +958,10 @@ footer {
         margin-top: 20px;
     }
 }
+.star {
+    display: inline-block;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    color: #C5A45E;
+    vertical-align: middle;
+}
