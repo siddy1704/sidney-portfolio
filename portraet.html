@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pen Tool-portræt | Sidney</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html" class="logo">sidney.</a>
+            <ul>
+                <li><a href="index.html">Forside</a></li>
+                <li><a href="om-mig.html">Om mig</a></li>
+                <li><a href="projekter.html">Projekter</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="project-detail">
+            <p class="eyebrow">PROJEKT 05 · ILLUSTRATION</p>
+            <h1>Pen Tool-portræt</h1>
+            <p>
+                Et personligt selvportræt skabt med Pen Tool
+                i Adobe Illustrator.
+            </p>
+
+         <div class="photo-comparison">
+    <div>
+        <h2>Originalfoto</h2>
+        <img src="PenTool-original.jpg"
+             alt="Originalt fotografi brugt som reference"
+             onclick="openLightbox(this.src)">
+    </div>
+
+    <div>
+        <h2>Færdigt portræt</h2>
+        <img src="pentool-portraet.png"
+             alt="Digitalt selvportræt tegnet i Illustrator"
+             onclick="openLightbox(this.src)">
+    
+</div>
+</div>
+
+<div id="lightbox" class="lightbox" onclick="closeLightbox()">
+    <span class="lightbox-close">&times;</span>
+    <img id="lightbox-image" src="pentool-portraet.png" alt="Forstørret billede">
+</div>
+        </section>
+
+        <div class="project-description">
+            
+<div class="project-description">
+
+    <h2>Om projektet</h2>
+    <p>
+        I dette projekt arbejdede jeg med at skabe et digitalt
+        selvportræt i Adobe Illustrator. Med udgangspunkt i et
+        fotografi skulle jeg omsætte et almindeligt billede til
+        en grafisk illustration ved hjælp af Pen Tool.
+    </p>
+
+    <h2>Arbejdsproces og Pen Tool</h2>
+    <p>
+        Jeg begyndte med at indsætte mit eget fotografi som
+        reference og arbejdede derefter med at tegne ovenpå
+        billedet. Ved hjælp af Pen Tool opbyggede jeg portrættet
+        med forskellige former og kurver, som tilsammen
+        dannede ansigtets konturer og detaljer.
+    </p>
+    <p>
+        Undervejs arbejdede jeg med ankerpunkter, kurver og
+        farveflader for at skabe et mere sammenhængende
+        og genkendeligt udtryk.
+    </p>
+
+    <h2>Refleksion og læring</h2>
+    <p>
+        Projektet gav mig praktisk erfaring med Pen Tool
+        og vektorbaseret illustration. Jeg fik en bedre
+        forståelse for, hvordan former, linjer og farver
+        kan bruges til at skabe et personligt grafisk
+        udtryk ud fra et fotografi.
+    </p>
+
+</div>
+
+        </div>
+
+        <a href="projekter.html" class="back-button">← Tilbage til projekter</a>
+    </main>
+<script>
+function openLightbox(imageSrc) {
+    document.getElementById("lightbox-image").src = imageSrc;
+    document.getElementById("lightbox").classList.add("active");
+}
+
+function closeLightbox() {
+    document.getElementById("lightbox").classList.remove("active");
+}
+</script>
+<footer>
+    <div class="footer-content">
+        <div class="footer-left">
+            <h2>Lad os tage en snak</h2>
+            <p>Har du spørgsmål, idéer eller lyst til at samarbejde?</p>
+        </div>
+
+        <div class="footer-contact">
+            <p>
+                <strong>E-mail:</strong><br>
+                <a href="mailto:nokosidney4@gmail.com">
+                    nokosidney4@gmail.com
+                </a>
+            </p>
+            <p>
+                <strong>Telefon:</strong><br>
+                <a href="tel:+4561400116">
+                    +45 61 40 01 16
+                </a>
+            </p>
+        </div>
+
+        <span class="footer-logo">Sidney Noko Vanessa Wiesner</span>
+    </div>
+</footer>
+</body>
+</html>
